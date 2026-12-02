@@ -219,7 +219,8 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 
 For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_links&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
 
-If you find YINI useful, consider starring [YINI-spec](https://github.com/YINI-lang/YINI-spec) or the repository for a tool you use. A star can help others discover YINI on GitHub 🙂
+If you find YINI useful, consider starring [YINI-spec](https://github.com/YINI-lang/YINI-spec) or the repository for a tool  
+you use. A star can help others discover YINI on GitHub 🙂
 
 ## Questions and feedback
 
