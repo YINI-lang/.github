@@ -21,7 +21,7 @@ port   = 8080
 limits = { rpm: 1200, burst: 60 }  // An inline object
 ```
 
-Here, `^ App` and `^ Server` start top-level sections. `^^ Features` starts a section inside `App`. The number of `^` characters sets the nesting level, so indentation is optional and does not affect the structure. The example uses lenient mode (the default). In strict mode, add `/END` at the end of the file.
+Here, `^ App` and `^ Server` start top-level sections. `^^ Features` starts a section inside `App`. The number of `^` characters sets the nesting level, so indentation is optional and does not affect the structure. The example uses lenient mode (the default). Strict mode requires exactly one top-level section and a closing `/END` marker.
 
 ## Try it now
 
@@ -52,7 +52,7 @@ Requires Node.js 20 or later. To use YINI in your application, install the Node.
 npm install yini-parser
 ```
 
-See the [parser documentation](https://yini-lang.org/tools/yini-parser-ts/?utm_source=github&utm_campaign=yini_page&utm_content=readme&utm_medium=referral) for usage examples.
+See the [parser documentation](https://yini-lang.org/tools/yini-parser-ts/?utm_source=github&utm_campaign=yini_page&utm_content=readme_try&utm_medium=referral) for usage examples.
 
 ### Go
 
@@ -69,9 +69,28 @@ For a walkthrough, see the [Getting Started](https://yini-lang.org/use-yini/get-
 ## Comparisons
 
 <details>
-<summary>Compare the example with JSON, YAML, TOML, XML, and INI</summary>
+<summary>Compare a configuration across formats</summary>
 
-The YINI example above represents the same kind of configuration data as this JSON:
+Here is a small application configuration in YINI.
+
+```ini
+@yini
+
+^ Application
+name = "Demo Application"
+version = "1.0.0"
+debug = true
+
+^^ Server
+host = "localhost"
+port = 8080
+
+^^^ Logging
+level = "info"
+file = "./app.log"
+```
+
+Here are the same settings in JSON.
 
 ```json
 {
@@ -174,7 +193,7 @@ If you write or maintain configuration that people edit by hand, YINI may be use
 
 ## Project status
 
-The [YINI specification](https://yini-lang.org/refs/specification/?utm_source=github&utm_campaign=yini_page&utm_content=readme&utm_medium=referral) is at `1.0.0-RC.7`, released on November 14, 2026; the final `1.0.0` format release is still ahead. See the [RC7 release notes](https://github.com/YINI-lang/YINI-spec/releases/tag/v1.0.0-rc.7).
+The [YINI specification](https://yini-lang.org/refs/specification/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_status&utm_medium=referral) is at `1.0.0-RC.7`, released on November 14, 2026; the final `1.0.0` format release is still ahead. See the [RC7 release notes](https://github.com/YINI-lang/YINI-spec/releases/tag/v1.0.0-rc.7).
 
 The TypeScript parser and CLI are available, the Python parser is a release candidate, and the Go parser is in beta. YINI is best suited to experimentation and controlled projects for now. Check each tool's release notes for specification support and test it against your needs before adopting it.
 
@@ -194,11 +213,13 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 ### Tools, examples, and documentation
 
 * **[yini-cli](https://github.com/YINI-lang/yini-cli)** — command-line tooling for validating and working with YINI files.
-* **[yini-demo-apps](https://github.com/YINI-lang/yini-demo-apps)** — small demo applications showing how YINI can be used in real projects.
+* **[yini-demo-apps](https://github.com/YINI-lang/yini-demo-apps)** (source code) — small demo applications showing how YINI can be used in real projects.
 * **[yini-syntax-highlighting](https://github.com/YINI-lang/yini-syntax-highlighting)** — syntax highlighting definitions for editors that support TextMate grammars.
 * **[yini-homepage](https://github.com/YINI-lang/yini-homepage)** — homepage and documentation site for YINI.
 
-For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
+For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_links&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
+
+If you find YINI useful, consider starring [YINI-spec](https://github.com/YINI-lang/YINI-spec) or the repository for a tool you use. A star can help others discover YINI on GitHub 🙂
 
 ## Questions and feedback
 
