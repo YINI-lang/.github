@@ -23,6 +23,8 @@ limits = { rpm: 1200, burst: 60 }  // An inline object
 
 Here, `^ App` and `^ Server` start top-level sections. `^^ Features` starts a section inside `App`. The number of `^` characters sets the nesting level, so indentation is optional and does not affect the structure. The example uses lenient mode (the default). Strict mode requires exactly one top-level section and a closing `/END` marker.
 
+---
+
 ## Try it now
 
 Try the example in the [YINI Playground](https://yini-lang.org/playground/?utm_source=github&utm_campaign=yini_page&utm_content=readme_try&utm_medium=referral), or save it as `config.yini` and use one of the tools below.
@@ -65,6 +67,8 @@ go get github.com/YINI-lang/yini-parser-go@latest
 See the [Go parser documentation](https://github.com/YINI-lang/yini-parser-go) for usage examples.
 
 For a walkthrough, see the [Getting Started](https://yini-lang.org/use-yini/get-started/?utm_source=github&utm_campaign=yini_page&utm_content=readme_try&utm_medium=referral) guide.
+
+---
 
 ## Comparisons
 
@@ -183,19 +187,27 @@ In this INI example, dotted section names are a naming convention rather than bu
 
 </details>
 
+---
+
 ## Why does YINI exist?
 
 YINI combines INI-style assignments with explicit nesting, comments, and typed values. Its section markers show the structure even when indentation changes. It is intended for configuration people write and review; established formats may fit better when a project already depends on their tooling.
 
+---
+
 ## Who is YINI for?
 
 If you write or maintain configuration that people edit by hand, YINI may be useful to explore for an app, service, or internal tool. If you're comparing formats or building tooling, you're welcome here too. Feel free to try the example, ask a question, or share what you find.
+
+---
 
 ## Project status
 
 The [YINI specification](https://yini-lang.org/refs/specification/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_status&utm_medium=referral) is at `1.0.0-RC.7`, released on November 14, 2026; the final `1.0.0` format release is still ahead. See the [RC7 release notes](https://github.com/YINI-lang/YINI-spec/releases/tag/v1.0.0-rc.7).
 
 The TypeScript parser and CLI are available, the Python parser is a release candidate, and the Go parser is in beta. YINI is best suited to experimentation and controlled projects for now. Check each tool's release notes for specification support and test it against your needs before adopting it.
+
+---
 
 ## Main repositories
 
@@ -222,13 +234,19 @@ For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm
 If you find YINI useful, consider starring [YINI-spec](https://github.com/YINI-lang/YINI-spec) or the repository for a tool  
 you use. A star can help others discover YINI on GitHub 🙂
 
+---
+
 ## Questions and feedback
 
 Questions are welcome. For help with YINI syntax, usage, or the project, start a thread in [YINI-lang Discussions](https://github.com/orgs/YINI-lang/discussions). If you find a parser or tool bug, open an issue in that repository. For specification errors or unclear rules, use [YINI-spec issues](https://github.com/YINI-lang/YINI-spec/issues).
 
+---
+
 ## Contributing
 
 Contributions are welcome, including test cases, documentation fixes, examples, and review of specification edge cases. Start with the relevant repository's README or issues.
+
+---
 
 ## Philosophy
 
