@@ -1,8 +1,12 @@
 # YINI-lang
 
-**YINI** is an INI-inspired format for human-edited configuration. It uses familiar `key = value` assignments, supports nested sections and typed values, and does not use indentation to define structure.
+**YINI** is an INI-inspired configuration format designed for humans to write and read. It combines familiar `key = value` assignments with typed values and nested sections - without relying on indentation to define structure.
 
-YINI aims to be less verbose than JSON and XML, simpler than YAML, more expressive than INI, and less repetitive than TOML.
+Compared to existing formats, YINI is:
+- **More expressive** than INI.
+- **Simpler** than YAML.
+- **Less repetitive** than TOML.
+- **Less verbose** than JSON and XML.
 
 ```ini
 @yini
@@ -21,7 +25,11 @@ port   = 8080
 limits = { rpm: 1200, burst: 60 }  // An inline object
 ```
 
-Here, `^ App` and `^ Server` start top-level sections. `^^ Features` starts a section inside `App`. The number of `^` characters sets the nesting level, so indentation is optional and does not affect the structure. The example uses lenient mode (the default). Strict mode requires exactly one top-level section and a closing `/END` marker.
+
+**Key Mechanics:**
+
+- **Explicit nesting:** Section depth is defined by the number of `^` symbols (e.g., `^` for top-level, `^^` for nested), making indentation optional.
+- **Lenient vs. strict:** Files run in a flexible lenient mode by default, or an optional strict mode requiring a single top-level section and an `/END` marker.
 
 ---
 
@@ -213,21 +221,21 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 
 ### Specification and tests
 
-* **[YINI-spec](https://github.com/YINI-lang/YINI-spec)** — the YINI language specification and grammar.
-* **[yini-test-suite](https://github.com/YINI-lang/yini-test-suite)** — shared parser test suite for validating YINI parser implementations.
+* **[YINI-spec](https://github.com/YINI-lang/YINI-spec)** — The rules for writing and reading YINI files.
+* **[yini-test-suite](https://github.com/YINI-lang/yini-test-suite)** — Shared tests that check whether parsers follow the YINI rules.
 
 ### Parsers
 
-* **[yini-parser-typescript](https://github.com/YINI-lang/yini-parser-typescript)** — official Node.js / TypeScript parser implementation.
-* **[yini-parser-python](https://github.com/YINI-lang/yini-parser-python)** — official Python parser implementation.
-* **[yini-parser-go](https://github.com/YINI-lang/yini-parser-go)** — official Go parser implementation (beta).
+* **[yini-parser-typescript](https://github.com/YINI-lang/yini-parser-typescript)** — Read YINI files in Node.js apps written in JavaScript or TypeScript.
+* **[yini-parser-python](https://github.com/YINI-lang/yini-parser-python)** — Read YINI files in Python apps.
+* **[yini-parser-go](https://github.com/YINI-lang/yini-parser-go)** (beta) — Read YINI files in Go apps.
 
 ### Tools, examples, and documentation
 
-* **[yini-cli](https://github.com/YINI-lang/yini-cli)** — command-line tooling for validating and working with YINI files.
-* **[yini-demo-apps](https://github.com/YINI-lang/yini-demo-apps)** (source code) — small demo applications showing how YINI can be used in real projects.
-* **[yini-syntax-highlighting](https://github.com/YINI-lang/yini-syntax-highlighting)** — syntax highlighting definitions for editors that support TextMate grammars.
-* **[yini-homepage](https://github.com/YINI-lang/yini-homepage)** — homepage and documentation site for YINI.
+* **[yini-cli](https://github.com/YINI-lang/yini-cli)** — Check and convert YINI files from the command line.
+* **[yini-demo-apps](https://github.com/YINI-lang/yini-demo-apps)** (source code) — Small example apps that use YINI for their settings.
+* **[yini-syntax-highlighting](https://github.com/YINI-lang/yini-syntax-highlighting)** — Syntax highlighting for YINI files in VS Code and other editors that support TextMate grammars.
+* **[yini-homepage](https://github.com/YINI-lang/yini-homepage)** — The YINI website, with guides, examples, and the online playground.
 
 For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_links&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
 
