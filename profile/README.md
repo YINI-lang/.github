@@ -270,7 +270,7 @@ The format favors explicit structure over hidden behavior, readability over clev
 
 YINI was created by Marko K. Seppänen, a software engineer
 with an MSc in Software Engineering and Technology from
-Chalmers University of Technology, specialising in
+Chalmers University of Technology (Gothenburg, Sweden), specialising in
 Programming Languages.
 
 He has been programming since the mid-1980s and has over
