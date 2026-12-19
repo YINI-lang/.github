@@ -266,6 +266,22 @@ The format favors explicit structure over hidden behavior, readability over clev
 
 ---
 
+## Creator & Maintainer
+
+YINI was created by Marko K. Seppänen, a software engineer
+with an MSc in Software Engineering and Technology from
+Chalmers University of Technology, specialising in
+Programming Languages.
+
+He has been programming since the mid-1980s and has over
+nine years of professional software development experience,
+primarily through consulting work, including work with
+Volvo Technology, Scale AI, and Plejd.
+
+[More about YINI and its creator](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_creator&utm_medium=referral)
+
+---
+
 ## License
 
 Licenses vary by repository. See each repository’s `LICENSE` file for the applicable terms.
