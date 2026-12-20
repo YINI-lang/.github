@@ -1,5 +1,12 @@
 # YINI-lang
 
+<img
+  src="./assets/yola-lying.svg"
+  alt="Yola, the YINI Arctic fox mascot"
+  align="right"
+  width="180"
+/>
+
 **YINI** is an INI-inspired configuration format designed for humans to write and read. It combines familiar `key = value` assignments with typed values and nested sections - without relying on indentation to define structure.
 
 Compared to existing formats, YINI is:
