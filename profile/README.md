@@ -3,6 +3,7 @@
 <img
   src="./assets/yola-lying.svg"
   alt="Yola, the YINI Arctic fox mascot"
+  title="Yola, the YINI Arctic fox mascot"
   align="right"
   width="180"
 />
