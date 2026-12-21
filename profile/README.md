@@ -41,6 +41,13 @@ limits = { rpm: 1200, burst: 60 }  // An inline object
 
 ---
 
+## Editor support
+
+- **VS Code.** Open **Extensions**, search for [YINI Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=yini-lang.yini-syntax-highlighting), and click **Install**. Then open a `.yini` file.
+- **Notepad++.** Open the [YINI XML file](https://github.com/YINI-lang/yini-syntax-highlighting/blob/main/notepadplusplus/YINI_byYINI-lang.xml) on GitHub and click **Download raw file**. In Notepad++, go to **Language → User Defined Language → Define your language…**, click **Import…**, and select the downloaded file. Restart Notepad++ and open a `.yini` file. If highlighting doesn’t appear, choose **Language → YINI**.
+
+---
+
 ## Try it now
 
 Try the example in the [YINI Playground](https://yini-lang.org/playground/?utm_source=github&utm_campaign=yini_page&utm_content=readme_try&utm_medium=referral), or save it as `config.yini` and use one of the tools below.
@@ -227,10 +234,12 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 
 ## Main repositories
 
-### Specification and tests
+### Tools, examples, and documentation
 
-* **[YINI-spec](https://github.com/YINI-lang/YINI-spec)** — The rules for writing and reading YINI files.
-* **[yini-test-suite](https://github.com/YINI-lang/yini-test-suite)** — Shared tests that check whether parsers follow the YINI rules.
+* **[yini-cli](https://github.com/YINI-lang/yini-cli)** — Check and convert YINI files from the command line.
+* **[yini-demo-apps](https://github.com/YINI-lang/yini-demo-apps)** (source code) — Small example apps that use YINI for their settings.
+* **[yini-syntax-highlighting](https://github.com/YINI-lang/yini-syntax-highlighting)** — Syntax highlighting for YINI files in VS Code and other editors that support TextMate grammars.
+* **[yini-homepage](https://github.com/YINI-lang/yini-homepage)** — The YINI website, with guides, examples, and the online playground.
 
 ### Parsers
 
@@ -238,12 +247,10 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 * **[yini-parser-python](https://github.com/YINI-lang/yini-parser-python)** — Read YINI files in Python apps.
 * **[yini-parser-go](https://github.com/YINI-lang/yini-parser-go)** (beta) — Read YINI files in Go apps.
 
-### Tools, examples, and documentation
+### Specification and tests
 
-* **[yini-cli](https://github.com/YINI-lang/yini-cli)** — Check and convert YINI files from the command line.
-* **[yini-demo-apps](https://github.com/YINI-lang/yini-demo-apps)** (source code) — Small example apps that use YINI for their settings.
-* **[yini-syntax-highlighting](https://github.com/YINI-lang/yini-syntax-highlighting)** — Syntax highlighting for YINI files in VS Code and other editors that support TextMate grammars.
-* **[yini-homepage](https://github.com/YINI-lang/yini-homepage)** — The YINI website, with guides, examples, and the online playground.
+* **[YINI-spec](https://github.com/YINI-lang/YINI-spec)** — The rules for writing and reading YINI files.
+* **[yini-test-suite](https://github.com/YINI-lang/yini-test-suite)** — Shared tests that check whether parsers follow the YINI rules.
 
 For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_links&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
 
