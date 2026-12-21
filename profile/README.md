@@ -8,7 +8,7 @@
     width="35%"
 />
 
-**YINI** is an INI-inspired configuration format designed for humans to write and read. It combines familiar `key = value` assignments with typed values and nested sections - without relying on indentation to define structure.
+**YINI** is an INI-inspired configuration format designed for humans to write and read. It combines familiar `key = "value"` assignments with typed values and nested sections - without relying on indentation to define structure.
 
 Compared to existing formats, YINI is:
 - **More expressive** than INI.
