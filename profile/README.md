@@ -1,11 +1,11 @@
 # YINI-lang
 
 <img
-  src="./assets/yola-lying.svg"
-  alt="Yola, the YINI Arctic fox mascot"
-  title="Yola, the YINI Arctic fox mascot"
-  align="right"
-  width="35%"
+    src="./Assets/yola-lying.svg"
+    alt="Yola, the YINI Arctic fox mascot"
+    title="Yola, the YINI Arctic fox mascot"
+    align="right"
+    width="35%"
 />
 
 **YINI** is an INI-inspired configuration format designed for humans to write and read. It combines familiar `key = value` assignments with typed values and nested sections - without relying on indentation to define structure.
