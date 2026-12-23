@@ -214,21 +214,21 @@ In this INI example, dotted section names are a naming convention rather than bu
 
 ## Why does YINI exist?
 
-YINI combines INI-style assignments with explicit nesting, comments, and typed values. Its section markers show the structure even when indentation changes. It is intended for configuration people write and review; established formats may fit better when a project already depends on their tooling.
+YINI combines INI-style assignments with explicit nesting, comments, and typed values. Its section markers show the structure even when indentation changes.
 
 ---
 
 ## Who is YINI for?
 
-If you write or maintain configuration that people edit by hand, YINI may be useful to explore for an app, service, or internal tool. If you're comparing formats or building tooling, you're welcome here too. Feel free to try the example, ask a question, or share what you find.
+YINI is designed for people who write or maintain configuration files by hand for apps, services, and internal tools. If you're comparing formats or building tooling, you're welcome here too. Try the example, ask a question, or share what you find.
 
 ---
 
 ## Project status
 
-The [YINI specification](https://yini-lang.org/refs/specification/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_status&utm_medium=referral) is at `1.0.0-RC.7`, released on November 14, 2026; the final `1.0.0` format release is still ahead. See the [RC7 release notes](https://github.com/YINI-lang/YINI-spec/releases/tag/v1.0.0-rc.7).
+The current [YINI specification](https://yini-lang.org/refs/specification/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_status&utm_medium=referral) is release candidate `1.0.0-RC.7`, published on November 14, 2026. See the [RC7 release notes](https://github.com/YINI-lang/YINI-spec/releases/tag/v1.0.0-rc.7).
 
-The TypeScript parser and CLI are available, the Python parser is a release candidate, and the Go parser is in beta. YINI is best suited to experimentation and controlled projects for now. Check each tool's release notes for specification support and test it against your needs before adopting it.
+The TypeScript parser and CLI are available, the Python parser is a release candidate, and the Go parser is in beta. See each tool's release notes for details on specification support.
 
 ---
 
