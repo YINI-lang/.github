@@ -234,6 +234,18 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 
 ## Main repositories
 
+### Specification and tests
+
+* **[YINI-spec](https://github.com/YINI-lang/YINI-spec)** — The rules for writing and reading YINI files.
+* **[yini-test-suite](https://github.com/YINI-lang/yini-test-suite)** — Shared tests that check whether parsers follow the YINI rules.
+
+For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_links&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
+
+⭐ If you find YINI useful, consider starring [YINI-spec](https://github.com/YINI-lang/YINI-spec) or the repository for a tool  
+you use. A star can help others discover YINI on GitHub 🙂
+
+---
+
 ### Tools, examples, and documentation
 
 * **[yini-cli](https://github.com/YINI-lang/yini-cli)** — Check and convert YINI files from the command line.
@@ -246,18 +258,6 @@ The TypeScript parser and CLI are available, the Python parser is a release cand
 * **[yini-parser-typescript](https://github.com/YINI-lang/yini-parser-typescript)** — Read YINI files in Node.js apps written in JavaScript or TypeScript.
 * **[yini-parser-python](https://github.com/YINI-lang/yini-parser-python)** — Read YINI files in Python apps.
 * **[yini-parser-go](https://github.com/YINI-lang/yini-parser-go)** (beta) — Read YINI files in Go apps.
-
-### Specification and tests
-
-* **[YINI-spec](https://github.com/YINI-lang/YINI-spec)** — The rules for writing and reading YINI files.
-* **[yini-test-suite](https://github.com/YINI-lang/yini-test-suite)** — Shared tests that check whether parsers follow the YINI rules.
-
-For documentation and examples, visit [yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_page&utm_content=readme_project_links&utm_medium=referral). See also [third-party and other YINI tools](https://github.com/YINI-lang/YINI-spec/wiki/Get-YINI-Tools).
-
-⭐ If you find YINI useful, consider starring [YINI-spec](https://github.com/YINI-lang/YINI-spec) or the repository for a tool  
-you use. A star can help others discover YINI on GitHub 🙂
-
----
 
 ## Questions and feedback
 
